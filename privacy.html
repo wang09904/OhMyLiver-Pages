@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - OhMyLiver</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            font-size: 2em;
+            margin-bottom: 30px;
+            color: #1d1d1f;
+        }
+        h2 {
+            font-size: 1.3em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #1d1d1f;
+        }
+        p {
+            margin-bottom: 15px;
+            color: #515154;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #d2d2d7;
+            font-size: 0.9em;
+            color: #86868b;
+        }
+        .lang-selector {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        .lang-selector button {
+            background: none;
+            border: 1px solid #d2d2d7;
+            padding: 8px 16px;
+            margin-left: 8px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+        .lang-selector button:hover {
+            background: #f5f5f7;
+        }
+        .lang-selector button.active {
+            background: #007aff;
+            color: white;
+            border-color: #007aff;
+        }
+        .content {
+            display: none;
+        }
+        .content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="lang-selector">
+            <button onclick="switchLang('zh')" id="btn-zh" class="active">中文</button>
+            <button onclick="switchLang('en')" id="btn-en">English</button>
+            <button onclick="switchLang('ja')" id="btn-ja">日本語</button>
+        </div>
+
+        <!-- 中文版本 -->
+        <div id="content-zh" class="content active">
+            <h1>隐私政策</h1>
+            
+            <h2>1. 数据存储与安全</h2>
+            <p>OhMyLiver 是一款本地化健康管理应用。您的所有健康数据（包括但不限于饮食记录、身体指标、化验单数据）均存储在您设备的本地数据库（CoreData）中。我们未部署任何后端服务器,也不会将您的个人数据上传至云端或第三方服务器。</p>
+            
+            <h2>2. HealthKit 数据使用</h2>
+            <p>在您授权的前提下，我们仅读取 Apple HealthKit 中的步数数据，用于展示您的每日运动进度。该数据仅在 App 本地使用，绝不会出售或分享给任何第三方。</p>
+            
+            <h2>3. 数据备份</h2>
+            <p>由于我们不提供云端同步服务，请您务必利用 Apple iCloud 的全机备份功能来保障数据安全。用户可以随时通过删除应用来销毁设备上的所有本地数据。由于我们不持有您的任何数据，因此无法代为执行删除。</p>
+            
+            <h2>4. 医疗免责声明</h2>
+            <p>本应用仅作为记录与辅助分析工具。应用内提供的所有数据分析（如 FIB-4 指数、趋势图表）均源自既有医学公式与公共指南，不应被视为诊断建议、医疗处方或医嘱。本应用无法识别急性症状或潜在的并发症。在使用本应用的过程中，您应始终咨询专业医生或医疗机构，并遵循其指导。</p>
+            
+            <h2>5. 第三方关系声明</h2>
+            <p>本应用与 AASLD（美国肝病研究学会）、EASL（欧洲肝脏研究学会）或其他任何提及的医疗组织均无任何官方隶属、合作或背书关系。本应用内提供的生活习惯建议参考了包括上述机构在内的公开医学指南中的科学共识，但这些机构并未审查或认可本应用。</p>
+            
+            <h2>6. 儿童隐私</h2>
+            <p>本应用不直接向 13 岁（或您所在地法律规定的年龄）以下的儿童提供服务，且我们不收集任何个人信息。</p>
+            
+            <div class="footer">
+                <p>如有任何疑问，请通过邮件联系我们：h357927841@163.com</p>
+                <p>最近更新日期：2026年1月26日</p>
+                <p>© 2024-2026 OhMyLiver. 保留所有权利。</p>
+            </div>
+        </div>
+
+        <!-- English Version -->
+        <div id="content-en" class="content">
+            <h1>Privacy Policy</h1>
+            
+            <h2>1. Data Storage & Security</h2>
+            <p>OhMyLiver is a local health management app. All your health data (including but not limited to dietary records, body metrics, and lab test data) is stored in your device's local database (CoreData). We have not deployed any backend servers and will not upload your personal data to the cloud or third-party servers.</p>
+            
+            <h2>2. HealthKit Data Usage</h2>
+            <p>With your authorization, we only read step count data from Apple HealthKit to display your daily exercise progress. This data is used only locally within the app and will never be sold or shared with any third parties.</p>
+            
+            <h2>3. Data Backup</h2>
+            <p>Since we do not provide cloud sync services, please use Apple iCloud's full device backup feature to ensure data security. Users can destroy all local data on the device at any time by deleting the app. Since we do not hold any of your data, we cannot perform deletion on your behalf.</p>
+            
+            <h2>4. Medical Disclaimer</h2>
+            <p>This application serves solely as a recording and auxiliary analysis tool. All data analysis provided within the app (such as FIB-4 index and trend charts) is derived from established medical formulas and public guidelines and should not be considered diagnostic advice, medical prescriptions, or medical orders. This app cannot identify acute symptoms or potential complications. While using this app, you should always consult professional doctors or medical institutions and follow their guidance.</p>
+            
+            <h2>5. Third-Party Disclaimer</h2>
+            <p>This app has no official affiliation, partnership, or endorsement relationship with AASLD (American Association for the Study of Liver Diseases), EASL (European Association for the Study of the Liver), or any other mentioned medical organizations. The lifestyle recommendations provided within this app reference scientific consensus from public medical guidelines, including those from the aforementioned institutions, but these organizations have not reviewed or endorsed this app.</p>
+            
+            <h2>6. Children's Privacy</h2>
+            <p>This application does not directly provide services to children under 13 (or the age specified by local laws), and we do not collect any personal information.</p>
+            
+            <div class="footer">
+                <p>If you have any questions, please contact us via email: h357927841@163.com</p>
+                <p>Last Updated: January 26, 2026</p>
+                <p>© 2024-2026 OhMyLiver. All rights reserved.</p>
+            </div>
+        </div>
+
+        <!-- 日本語版 -->
+        <div id="content-ja" class="content">
+            <h1>プライバシーポリシー</h1>
+            
+            <h2>1. データ保存とセキュリティ</h2>
+            <p>OhMyLiverはローカルの健康管理アプリです。すべての健康データ（食事記録、身体指標、検査結果を含む）はCoreDataを使用してデバイスのローカルに保存されます。バックエンドサーバーはなく、個人データをクラウドやサードパーティのサーバーにアップロードすることはありません。</p>
+            
+            <h2>2. HealthKitデータの使用</h2>
+            <p>お客様の許可を得た上で、Apple HealthKitから歩数データのみを読み取り、毎日の運動進捗を表示します。このデータはアプリ内でローカルにのみ使用され、第三者に販売または共有されることはありません。</p>
+            
+            <h2>3. データバックアップ</h2>
+            <p>クラウド同期サービスを提供していないため、Apple iCloudのフルデバイスバックアップ機能を使用してデータの安全を確保してください。ユーザーはアプリを削除することで、いつでもデバイス上のすべてのローカルデータを削除できます。お客様のデータを保持していないため、代わりに削除を実行することはできません。</p>
+            
+            <h2>4. 医療免責事項</h2>
+            <p>本アプリは記録および補助的な分析ツールとしてのみ機能します。アプリ内で提供されるすべてのデータ分析（FIB-4指数、トレンドチャートなど）は、確立された医学的公式および公開ガイドラインから派生したものであり、診断アドバイス、医療処方、または医療指示とみなされるべきではありません。本アプリは急性症状や潜在的な合併症を識別することはできません。本アプリを使用する際は、常に専門医または医療機関に相談し、その指導に従ってください。</p>
+            
+            <h2>5. 第三者との関係に関する声明</h2>
+            <p>本アプリは、AASLD（米国肝臓病学会）、EASL（欧州肝臓学会）、またはその他の言及された医療機関との公式な提携、パートナーシップ、または推奨関係はありません。本アプリで提供される生活習慣の推奨事項は、上記の機関を含む公開医学ガイドラインの科学的コンセンサスを参照していますが、これらの機関は本アプリをレビューまたは承認していません。</p>
+            
+            <h2>6. 子供のプライバシー</h2>
+            <p>本アプリは13歳（または現地の法律で定められた年齢）未満の子供に直接サービスを提供することはありません。また、個人情報を収集することもありません。</p>
+            
+            <div class="footer">
+                <p>ご不明な点がございましたら、メールでお問い合わせください：h357927841@163.com</p>
+                <p>最終更新日：2026年1月26日</p>
+                <p>© 2024-2026 OhMyLiver. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 自动检测浏览器语言
+        function detectLanguage() {
+            const userLang = navigator.language || navigator.userLanguage;
+            if (userLang.startsWith('zh')) return 'zh';
+            if (userLang.startsWith('ja')) return 'ja';
+            return 'en';
+        }
+
+        // 切换语言
+        function switchLang(lang) {
+            // 隐藏所有内容
+            document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.lang-selector button').forEach(el => el.classList.remove('active'));
+            
+            // 显示选中的语言
+            document.getElementById('content-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+            
+            // 保存到localStorage
+            localStorage.setItem('preferredLang', lang);
+        }
+
+        // 页面加载时初始化语言
+        window.onload = function() {
+            const savedLang = localStorage.getItem('preferredLang');
+            const lang = savedLang || detectLanguage();
+            switchLang(lang);
+        };
+    </script>
+</body>
+</html>
