@@ -53,21 +53,43 @@
   }
   </script>
 </head>
-<body>
+<body class="lang-en">
   <header class="site-nav">
     <div class="container nav-inner">
       <a class="brand" href="#top" aria-label="Oh My Liver Home">
         <img class="brand-icon" src="assets/app-icon.png" alt="Oh My Liver app icon" width="30" height="30">
         <span>Oh My Liver</span>
       </a>
-      <nav aria-label="Primary navigation">
-        <ul class="nav-links">
-          <li class="nav-link-desktop"><a href="#features">Features</a></li>
-          <li class="nav-link-desktop"><a href="#privacy">On-Device</a></li>
-          <li class="nav-link-desktop"><a href="#pro">Pro</a></li>
-          <li><a class="nav-lang-pill" href="#languages">日本語 · 中文</a></li>
+
+      <div class="nav-right">
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="#features" data-i18n="nav.features">Features</a></li>
+            <li><a href="#pro" data-i18n="nav.pro">Pro</a></li>
+            <li class="nav-divider" aria-hidden="true"></li>
+            <li><a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a></li>
+            <li><a href="terms.html" data-i18n="nav.terms">Terms of Service</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="ja" aria-pressed="false" lang="ja">日本語</button>
+          <button type="button" class="lang-btn" data-set-lang="zh-Hans" aria-pressed="false" lang="zh-Hans">简体</button>
+          <button type="button" class="lang-btn" data-set-lang="zh-Hant" aria-pressed="false" lang="zh-Hant">繁體</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-mobile-bar">
+      <div class="container">
+        <ul class="nav-mobile-links" aria-label="Mobile quick links">
+          <li><a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a></li>
+          <li><a href="terms.html" data-i18n="nav.terms">Terms of Service</a></li>
+          <li><a href="#features" data-i18n="nav.features">Features</a></li>
+          <li><a href="#pro" data-i18n="nav.pro">Pro</a></li>
         </ul>
-      </nav>
+      </div>
     </div>
   </header>
 
@@ -78,17 +100,17 @@
         <div class="hero-copy">
           <div class="eyebrow eyebrow--hero">
             <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>On-Device Only · iPhone</span>
+            <span data-i18n="hero.eyebrow">On-Device Only · iPhone</span>
           </div>
           <h1 id="hero-heading" class="hero-title">Oh My Liver</h1>
-          <p class="hero-lead">Daily habits and lab values, organized side by side.</p>
-          <p class="hero-desc">
+          <p class="hero-lead" data-i18n="hero.lead">Daily habits and lab values, organized side by side.</p>
+          <p class="hero-desc" data-i18n="hero.desc">
             Log meals, movement, sleep, weight, and lab values such as ALT, AST, and GGT.
             View trends over time and export a PDF summary—with all records kept on your iPhone and never uploaded to the cloud.
           </p>
           <div class="hero-cta-row">
-            <a class="store-badge-link" href="https://apps.apple.com/app/id6758372281" target="_blank" rel="noopener noreferrer" aria-label="Download Oh My Liver on the App Store">
-              <img class="store-badge" src="assets/badges/app-store-en-white.svg" alt="Download on the App Store" width="144" height="48">
+            <a class="store-badge-link" data-badge-link href="https://apps.apple.com/app/id6758372281" target="_blank" rel="noopener noreferrer" aria-label="Download Oh My Liver on the App Store">
+              <img class="store-badge" data-badge-theme="white" src="assets/badges/app-store-en-white.svg" alt="Download on the App Store" width="144" height="48">
             </a>
           </div>
           <div class="hero-meta">
@@ -97,13 +119,13 @@
                 <rect x="3" y="11" width="18" height="11" rx="2"/>
                 <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
               </svg>
-              Stored locally on your iPhone
+              <span data-i18n="hero.meta1">Stored locally on your iPhone</span>
             </span>
             <span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M20 6 9 17l-5-5"/>
               </svg>
-              Free download · 7-day Pro trial for new subscribers
+              <span data-i18n="hero.meta2">Free download · 7-day Pro trial for new subscribers</span>
             </span>
           </div>
         </div>
@@ -114,6 +136,7 @@
               <div class="phone-screen">
                 <span class="phone-island" aria-hidden="true"></span>
                 <img
+                  data-screen="screen-today"
                   src="assets/screen-today.webp"
                   alt="Oh My Liver Today screen showing weekly review metrics, daily progress ring, and habit task list"
                   width="720"
@@ -129,12 +152,12 @@
     </section>
 
     <!-- Positioning, Privacy & Neutral Disclaimer -->
-    <section id="privacy" class="intro-band" aria-labelledby="intro-heading">
+    <section id="on-device" class="intro-band" aria-labelledby="intro-heading">
       <div class="container">
         <div class="intro-header" data-reveal>
-          <p class="section-kicker">Quiet, Private Record-Keeping</p>
-          <h2 id="intro-heading" class="section-heading">Built to put everyday habits and lab numbers in one place.</h2>
-          <p class="section-lead">
+          <p class="section-kicker" data-i18n="intro.kicker">Quiet, Private Record-Keeping</p>
+          <h2 id="intro-heading" class="section-heading" data-i18n="intro.heading">Built to put everyday habits and lab numbers in one place.</h2>
+          <p class="section-lead" data-i18n="intro.lead">
             For people tracking daily lifestyle routines alongside periodic lab results. Instead of scattering notes, spreadsheets, and lab report photos across different apps, Oh My Liver keeps them together in a single local log.
           </p>
         </div>
@@ -147,8 +170,8 @@
                 <line x1="12" y1="18" x2="12.01" y2="18"/>
               </svg>
             </div>
-            <h3>Kept on your iPhone</h3>
-            <p>All logs, body metrics, lab values, and report photos are saved in local device storage with no backend server and no cloud upload.</p>
+            <h3 data-i18n="pillar1.title">Kept on your iPhone</h3>
+            <p data-i18n="pillar1.desc">All logs, body metrics, lab values, and report photos are saved in local device storage with no backend server and no cloud upload.</p>
           </article>
 
           <article class="pillar">
@@ -157,8 +180,8 @@
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
               </svg>
             </div>
-            <h3>No account required</h3>
-            <p>Start logging immediately without sign-up or external tracking. Back up privately through your own Apple iCloud device backup if desired.</p>
+            <h3 data-i18n="pillar2.title">No account required</h3>
+            <p data-i18n="pillar2.desc">Start logging immediately without sign-up or external tracking. Back up privately through your own Apple iCloud device backup if desired.</p>
           </article>
 
           <article class="pillar">
@@ -170,8 +193,8 @@
                 <line x1="16" y1="17" x2="8" y2="17"/>
               </svg>
             </div>
-            <h3>Clear, structured history</h3>
-            <p>Look back across weeks and months at both daily habits and lab entries, or export a clean PDF summary whenever you need a copy.</p>
+            <h3 data-i18n="pillar3.title">Clear, structured history</h3>
+            <p data-i18n="pillar3.desc">Look back across weeks and months at both daily habits and lab entries, or export a clean PDF summary whenever you need a copy.</p>
           </article>
         </div>
 
@@ -182,7 +205,8 @@
             <line x1="12" y1="8" x2="12.01" y2="8"/>
           </svg>
           <p>
-            <strong>For personal tracking only:</strong> Oh My Liver is a record-keeping and data organization tool. It is not a diagnostic or medical tool and does not replace advice from a doctor.
+            <strong data-i18n="disclaimer.lead">For personal tracking only:</strong>
+            <span data-i18n="disclaimer.body">Oh My Liver is a record-keeping and data organization tool. It is not a diagnostic or medical tool and does not replace advice from a doctor.</span>
           </p>
         </aside>
       </div>
@@ -194,23 +218,23 @@
         <!-- 01 Daily Log -->
         <article class="feature-block" data-reveal>
           <div class="feature-copy">
-            <span class="feature-index feature-index--sage">01 · Daily Log</span>
-            <h2>Meals, movement, sleep, and weight—without the noise.</h2>
-            <p>
+            <span class="feature-index feature-index--sage" data-i18n="f1.index">01 · Daily Log</span>
+            <h2 data-i18n="f1.title">Meals, movement, sleep, and weight—without the noise.</h2>
+            <p data-i18n="f1.desc">
               Check in each day in a few taps. Record dietary choices, alcohol-free days, sleep duration, weight, and waist measurements, with optional step sync from Apple Health.
             </p>
             <ul class="feature-list">
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Quick dietary tags and daily abstinence toggle</span>
+                <span data-i18n="f1.li1">Quick dietary tags and daily abstinence toggle</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Optional Apple Health step sync alongside manual weight and sleep entries</span>
+                <span data-i18n="f1.li2">Optional Apple Health step sync alongside manual weight and sleep entries</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Customizable daily targets that stay private on your phone</span>
+                <span data-i18n="f1.li3">Customizable daily targets that stay private on your phone</span>
               </li>
             </ul>
           </div>
@@ -219,6 +243,7 @@
               <div class="phone-screen">
                 <span class="phone-island" aria-hidden="true"></span>
                 <img
+                  data-screen="screen-checkin"
                   src="assets/screen-checkin.webp"
                   alt="Oh My Liver Daily Log screen showing dietary check-ins and alcohol-free toggle"
                   width="720"
@@ -234,23 +259,23 @@
         <!-- 02 Lab Values -->
         <article class="feature-block feature-block--reverse" data-reveal>
           <div class="feature-copy">
-            <span class="feature-index feature-index--ice">02 · Lab Values</span>
-            <h2>Every lab result and report photo in one timeline.</h2>
-            <p>
+            <span class="feature-index feature-index--ice" data-i18n="f2.index">02 · Lab Values</span>
+            <h2 data-i18n="f2.title">Every lab result and report photo in one timeline.</h2>
+            <p data-i18n="f2.desc">
               Enter key lab numbers such as ALT, AST, GGT, platelets, lipids, and glucose by exam date, and attach photos of original reports so paper results are never misplaced.
             </p>
             <ul class="feature-list">
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Structured fields for ALT, AST, GGT, platelets, blood lipids, and glucose</span>
+                <span data-i18n="f2.li1">Structured fields for ALT, AST, GGT, platelets, blood lipids, and glucose</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Attach original lab or ultrasound report photos stored locally on your device</span>
+                <span data-i18n="f2.li2">Attach original lab or ultrasound report photos stored locally on your device</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Side-by-side comparison across exam dates</span>
+                <span data-i18n="f2.li3">Side-by-side comparison across exam dates</span>
               </li>
             </ul>
           </div>
@@ -259,6 +284,7 @@
               <div class="phone-screen">
                 <span class="phone-island" aria-hidden="true"></span>
                 <img
+                  data-screen="screen-labs"
                   src="assets/screen-labs.webp"
                   alt="Oh My Liver Edit Exam screen showing ALT, AST, GGT, platelet count, and report photo upload"
                   width="720"
@@ -274,23 +300,23 @@
         <!-- 03 Trends -->
         <article class="feature-block" data-reveal>
           <div class="feature-copy">
-            <span class="feature-index feature-index--slate">03 · Trend Charts · Pro</span>
-            <h2>See long-term trends across habits and numbers.</h2>
-            <p>
+            <span class="feature-index feature-index--slate" data-i18n="f3.index">03 · Trend Charts · Pro</span>
+            <h2 data-i18n="f3.title">See long-term trends across habits and numbers.</h2>
+            <p data-i18n="f3.desc">
               Plot weight, waist, check-in consistency, and lab metrics over time in clean, legible charts—organized strictly for personal tracking and reflection, not medical diagnosis.
             </p>
             <ul class="feature-list">
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Weight, ALT, and habit consistency plotted along matching timelines</span>
+                <span data-i18n="f3.li1">Weight, ALT, and habit consistency plotted along matching timelines</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Calm, uncluttered visuals built for reading month-to-month change</span>
+                <span data-i18n="f3.li2">Calm, uncluttered visuals built for reading month-to-month change</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Included with Oh My Liver Pro (7-day free trial for new subscribers)</span>
+                <span data-i18n="f3.li3">Included with Oh My Liver Pro (7-day free trial for new subscribers)</span>
               </li>
             </ul>
           </div>
@@ -299,6 +325,7 @@
               <div class="phone-screen">
                 <span class="phone-island" aria-hidden="true"></span>
                 <img
+                  data-screen="screen-trends"
                   src="assets/screen-trends.webp"
                   alt="Oh My Liver Health Trends screen displaying lifestyle, weight, and ALT correlation charts"
                   width="720"
@@ -318,24 +345,24 @@
       <div class="container pdf-grid">
         <div class="pdf-copy" data-reveal>
           <div class="eyebrow eyebrow--navy">
-            <span>04 · PDF Summary · Pro</span>
+            <span data-i18n="f4.index">04 · PDF Summary · Pro</span>
           </div>
-          <h2 id="pdf-heading">Export a clean PDF summary whenever you need one.</h2>
-          <p>
+          <h2 id="pdf-heading" data-i18n="f4.title">Export a clean PDF summary whenever you need one.</h2>
+          <p data-i18n="f4.desc">
             Turn your logged habits, lab value tables, and trend charts into a neatly formatted PDF right on your iPhone—easy to keep for your own records or bring to an appointment.
           </p>
           <ul class="pdf-list">
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>Generated 100% locally on your device—no file leaves your iPhone unless you share it</span>
+              <span data-i18n="f4.li1">Generated 100% locally on your device—no file leaves your iPhone unless you share it</span>
             </li>
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>Combines check-in summary, core lab tables, and trend charts in one printable layout</span>
+              <span data-i18n="f4.li2">Combines check-in summary, core lab tables, and trend charts in one printable layout</span>
             </li>
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>Share via AirDrop, Files, or print directly from iOS</span>
+              <span data-i18n="f4.li3">Share via AirDrop, Files, or print directly from iOS</span>
             </li>
           </ul>
         </div>
@@ -346,6 +373,7 @@
               <div class="phone-screen">
                 <span class="phone-island" aria-hidden="true"></span>
                 <img
+                  data-screen="screen-pdf"
                   src="assets/screen-pdf.webp"
                   alt="Oh My Liver Export Comprehensive Health PDF screen"
                   width="720"
@@ -357,6 +385,7 @@
             </div>
             <div class="pdf-sheet-peek">
               <img
+                data-screen="screen-pdf-sheet"
                 src="assets/screen-pdf-sheet.webp"
                 alt="Sample exported PDF summary page showing structured lab values and metrics"
                 width="840"
@@ -374,9 +403,9 @@
     <section id="pro" class="pro-section" aria-labelledby="pro-heading">
       <div class="container">
         <div class="pro-header" data-reveal>
-          <p class="section-kicker">Simple Model</p>
-          <h2 id="pro-heading" class="section-heading">Start free. Upgrade to Pro for trends and PDF export.</h2>
-          <p class="section-lead">
+          <p class="section-kicker" data-i18n="pro.kicker">Simple Model</p>
+          <h2 id="pro-heading" class="section-heading" data-i18n="pro.heading">Start free. Upgrade to Pro for trends and PDF export.</h2>
+          <p class="section-lead" data-i18n="pro.lead">
             Daily habit logging and local record storage are available with the free download. Oh My Liver Pro adds trend charts and PDF summary export, with a 7-day free trial for new subscribers.
           </p>
         </div>
@@ -384,21 +413,21 @@
         <div class="tier-grid" data-reveal>
           <article class="tier-card">
             <div>
-              <span class="tier-label">Included Free</span>
-              <h3>Daily Logging &amp; Local Storage</h3>
-              <p class="tier-subtitle">Everything you need to build a consistent daily record on your iPhone.</p>
+              <span class="tier-label" data-i18n="pro.free.label">Included Free</span>
+              <h3 data-i18n="pro.free.title">Daily Logging &amp; Local Storage</h3>
+              <p class="tier-subtitle" data-i18n="pro.free.sub">Everything you need to build a consistent daily record on your iPhone.</p>
               <ul class="tier-list">
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Daily log for meals, movement, sleep, weight, waist, and alcohol-free days</span>
+                  <span data-i18n="pro.free.li1">Daily log for meals, movement, sleep, weight, waist, and alcohol-free days</span>
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Optional Apple Health step sync</span>
+                  <span data-i18n="pro.free.li2">Optional Apple Health step sync</span>
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Local lab value entries and encrypted report photos</span>
+                  <span data-i18n="pro.free.li3">Local lab value entries and encrypted report photos</span>
                 </li>
               </ul>
             </div>
@@ -406,21 +435,21 @@
 
           <article class="tier-card tier-card--pro">
             <div>
-              <span class="tier-label">Oh My Liver Pro · 7-Day Free Trial</span>
-              <h3>Trend Charts &amp; PDF Summary</h3>
-              <p class="tier-subtitle">For looking across longer periods and exporting a clean copy of your records.</p>
+              <span class="tier-label" data-i18n="pro.paid.label">Oh My Liver Pro · 7-Day Free Trial</span>
+              <h3 data-i18n="pro.paid.title">Trend Charts &amp; PDF Summary</h3>
+              <p class="tier-subtitle" data-i18n="pro.paid.sub">For looking across longer periods and exporting a clean copy of your records.</p>
               <ul class="tier-list">
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Full trend charts for weight, habits, and lab values over time</span>
+                  <span data-i18n="pro.paid.li1">Full trend charts for weight, habits, and lab values over time</span>
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>On-device PDF summary export for personal archiving or visits</span>
+                  <span data-i18n="pro.paid.li2">On-device PDF summary export for personal archiving or visits</span>
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>7-day free trial for new subscribers; manage or cancel anytime in App Store settings</span>
+                  <span data-i18n="pro.paid.li3">7-day free trial for new subscribers; manage or cancel anytime in App Store settings</span>
                 </li>
               </ul>
             </div>
@@ -428,18 +457,18 @@
         </div>
 
         <div class="pro-cta" data-reveal>
-          <a class="store-badge-link" href="https://apps.apple.com/app/id6758372281" target="_blank" rel="noopener noreferrer" aria-label="Download Oh My Liver on the App Store">
-            <img class="store-badge badge-for-light" src="assets/badges/app-store-en-black.svg" alt="Download on the App Store" width="144" height="48">
-            <img class="store-badge badge-for-dark" src="assets/badges/app-store-en-white.svg" alt="Download on the App Store" width="144" height="48">
+          <a class="store-badge-link" data-badge-link href="https://apps.apple.com/app/id6758372281" target="_blank" rel="noopener noreferrer" aria-label="Download Oh My Liver on the App Store">
+            <img class="store-badge badge-for-light" data-badge-theme="black" src="assets/badges/app-store-en-black.svg" alt="Download on the App Store" width="144" height="48">
+            <img class="store-badge badge-for-dark" data-badge-theme="white" src="assets/badges/app-store-en-white.svg" alt="Download on the App Store" width="144" height="48">
           </a>
-          <p class="pro-cta-note">
+          <p class="pro-cta-note" data-i18n="pro.cta.note">
             Available for iPhone on the App Store. Subscriptions are billed through your Apple ID and can be managed or canceled anytime.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- Compact Japanese & Chinese Sections -->
+    <!-- Compact Japanese & Chinese Reference Sections (SEO + 1-click Full Switch) -->
     <section id="languages" class="intl-section" aria-label="Japanese and Chinese overview">
       <div class="container intl-grid" data-reveal>
         <!-- Japanese -->
@@ -462,6 +491,7 @@
               <img class="store-badge--sm badge-for-light" src="assets/badges/app-store-ja-black.svg" alt="App Storeからダウンロード" width="114" height="42">
               <img class="store-badge--sm badge-for-dark" src="assets/badges/app-store-ja-white.svg" alt="App Storeからダウンロード" width="114" height="42">
             </a>
+            <button type="button" class="intl-switch-btn" data-set-lang="ja" data-scroll-top>日本語で全ページを見る</button>
           </div>
         </article>
 
@@ -488,6 +518,7 @@
               <img class="store-badge--sm badge-for-light" src="assets/badges/app-store-zh-black.svg" alt="App Store 下载" width="114" height="42">
               <img class="store-badge--sm badge-for-dark" src="assets/badges/app-store-zh-white.svg" alt="App Store 下载" width="114" height="42">
             </a>
+            <button type="button" class="intl-switch-btn" data-set-lang="zh-Hans" data-scroll-top>切换全站为简体中文</button>
           </div>
         </article>
       </div>
@@ -502,18 +533,19 @@
           <span>Oh My Liver (OhMyLiver)</span>
         </div>
         <ul class="footer-links">
-          <li><a href="privacy.html">Privacy Policy</a></li>
-          <li><a href="terms.html">Terms of Service</a></li>
-          <li><a href="https://apps.apple.com/app/id6758372281" target="_blank" rel="noopener noreferrer">App Store</a></li>
+          <li><a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a></li>
+          <li><a href="terms.html" data-i18n="footer.terms">Terms of Service</a></li>
+          <li><a href="https://apps.apple.com/app/id6758372281" target="_blank" rel="noopener noreferrer" data-i18n="footer.store">App Store</a></li>
         </ul>
       </div>
       <div class="footer-bottom">
         <p>&copy; 2024–2026 Oh My Liver (OhMyLiver). All rights reserved.</p>
-        <p>Support &amp; legal information is available via our Privacy Policy and Terms of Service.</p>
+        <p data-i18n="footer.support">Support &amp; legal information is available via our Privacy Policy and Terms of Service.</p>
       </div>
     </div>
   </footer>
 
+  <script src="i18n.js" defer></script>
   <script>
     (function () {
       if (!('IntersectionObserver' in window)) return;
