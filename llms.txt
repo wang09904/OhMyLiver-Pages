@@ -11,6 +11,8 @@
 - [Lab Report Abbreviations: ALT, AST, GGT and Other Common Names](https://wang09904.github.io/OhMyLiver-Pages/articles/en/lab-report-abbreviations-glossary.html)
 - [怎么把历次化验结果整理成一份长期记录](https://wang09904.github.io/OhMyLiver-Pages/articles/zh-hans/lab-results-record-log.html)
 - [化验单常见缩写速查：ALT、AST、GGT 等名称对照](https://wang09904.github.io/OhMyLiver-Pages/articles/zh-hans/lab-report-abbreviations-glossary.html)
+- [検査値の記録を続けるには？健康診断の結果を長く残す方法](https://wang09904.github.io/OhMyLiver-Pages/articles/ja/lab-results-record-log.html)
+- [検査結果の略語一覧：ALT・AST・γ-GTP（GGT）などの正式名称](https://wang09904.github.io/OhMyLiver-Pages/articles/ja/lab-report-abbreviations-glossary.html)
 
 ## Legal
 - [Privacy Policy](https://wang09904.github.io/OhMyLiver-Pages/privacy.html)
