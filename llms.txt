@@ -1,0 +1,20 @@
+# Oh My Liver
+
+> Oh My Liver is an iPhone and iPad app for logging daily habits and lab values such as ALT, AST and GGT. Records stay on your device. It is a record-keeping tool, not a diagnostic or medical tool.
+
+## Pages
+- [Home and FAQ](https://wang09904.github.io/OhMyLiver-Pages/): what the app does, free vs Pro, privacy, supported languages and devices.
+- [Articles](https://wang09904.github.io/OhMyLiver-Pages/articles/): guides on keeping records of lab results and daily habits.
+
+## Articles
+- [How to Keep a Record of Your Lab Results Over Time](https://wang09904.github.io/OhMyLiver-Pages/articles/en/lab-results-record-log.html)
+- [Lab Report Abbreviations: ALT, AST, GGT and Other Common Names](https://wang09904.github.io/OhMyLiver-Pages/articles/en/lab-report-abbreviations-glossary.html)
+- [怎么把历次化验结果整理成一份长期记录](https://wang09904.github.io/OhMyLiver-Pages/articles/zh-hans/lab-results-record-log.html)
+- [化验单常见缩写速查：ALT、AST、GGT 等名称对照](https://wang09904.github.io/OhMyLiver-Pages/articles/zh-hans/lab-report-abbreviations-glossary.html)
+
+## Legal
+- [Privacy Policy](https://wang09904.github.io/OhMyLiver-Pages/privacy.html)
+- [Terms of Service](https://wang09904.github.io/OhMyLiver-Pages/terms.html)
+
+## App Store
+- [Oh My Liver on the App Store](https://apps.apple.com/app/id6758372281)
