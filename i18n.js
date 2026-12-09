@@ -14,6 +14,7 @@
       text: {
         'nav.features': 'Features',
         'nav.pro': 'Pro',
+        'nav.articles': 'Articles',
         'nav.privacy': 'Privacy Policy',
         'nav.terms': 'Terms of Service',
         'hero.eyebrow': 'On-Device Only · iPhone',
@@ -113,6 +114,7 @@
       text: {
         'nav.features': '主な機能',
         'nav.pro': 'Pro',
+        'nav.articles': '記事',
         'nav.privacy': 'プライバシーポリシー',
         'nav.terms': '利用規約',
         'hero.eyebrow': '端末内保存のみ · iPhone',
@@ -212,6 +214,7 @@
       text: {
         'nav.features': '核心功能',
         'nav.pro': 'Pro 会员',
+        'nav.articles': '文章',
         'nav.privacy': '隐私政策',
         'nav.terms': '服务条款',
         'hero.eyebrow': '数据仅留本机 · iPhone',
@@ -311,6 +314,7 @@
       text: {
         'nav.features': '核心功能',
         'nav.pro': 'Pro 方案',
+        'nav.articles': '文章',
         'nav.privacy': '隱私權政策',
         'nav.terms': '服務條款',
         'hero.eyebrow': '資料僅留本機 · iPhone',
