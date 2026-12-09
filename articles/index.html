@@ -38,47 +38,117 @@
         <span>Oh My Liver</span>
       </a>
 
-      <nav class="article-nav-links" aria-label="Primary navigation">
-        <a class="article-nav-current" href="index.html" aria-current="page">Articles</a>
-      </nav>
+      <div class="nav-right">
+        <nav class="article-nav-links" aria-label="Primary navigation">
+          <a class="article-nav-current" href="index.html" aria-current="page" data-ui="nav">Articles</a>
+        </nav>
+
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-articles-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-articles-lang="ja" aria-pressed="false" lang="ja">日本語</button>
+          <button type="button" class="lang-btn" data-articles-lang="zh-Hans" aria-pressed="false" lang="zh-Hans">简体</button>
+        </div>
+      </div>
     </div>
   </header>
 
   <main class="article-main">
     <div class="article-container">
-      <h1 class="articles-index-title">Articles</h1>
+      <section class="articles-lang-panel" id="en" data-lang-panel="en" lang="en">
+        <div class="articles-index-header">
+          <span class="articles-index-accent" aria-hidden="true"></span>
+          <h1 class="articles-index-title">Articles</h1>
+        </div>
 
-      <ul class="articles-index-list">
-        <li class="articles-index-item">
-          <a class="articles-index-link" href="en/lab-results-record-log.html">
-            <span class="articles-index-link-title">How to Keep a Record of Your Lab Results Over Time</span>
-            <span class="articles-index-link-date">Updated: December 9, 2026</span>
-          </a>
-        </li>
-        <li class="articles-index-item">
-          <a class="articles-index-link" href="en/lab-report-abbreviations-glossary.html">
-            <span class="articles-index-link-title">Lab Report Abbreviations: ALT, AST, GGT and Other Common Names</span>
-            <span class="articles-index-link-date">Updated: December 9, 2026</span>
-          </a>
-        </li>
-      </ul>
+        <ul class="articles-index-list">
+          <li class="articles-index-item">
+            <a class="articles-index-link" href="en/lab-results-record-log.html">
+              <span class="articles-index-link-body">
+                <span class="articles-index-link-title">How to Keep a Record of Your Lab Results Over Time</span>
+                <span class="articles-index-link-date">Updated: December 9, 2026</span>
+              </span>
+              <span class="articles-index-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="articles-index-item">
+            <a class="articles-index-link" href="en/lab-report-abbreviations-glossary.html">
+              <span class="articles-index-link-body">
+                <span class="articles-index-link-title">Lab Report Abbreviations: ALT, AST, GGT and Other Common Names</span>
+                <span class="articles-index-link-date">Updated: December 9, 2026</span>
+              </span>
+              <span class="articles-index-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </section>
 
-      <h2 class="articles-index-heading" lang="zh-Hans">文章</h2>
+      <section class="articles-lang-panel" id="zh-hans" data-lang-panel="zh-Hans" lang="zh-Hans">
+        <div class="articles-index-header">
+          <span class="articles-index-accent" aria-hidden="true"></span>
+          <h2 class="articles-index-title">文章</h2>
+        </div>
 
-      <ul class="articles-index-list articles-index-list--zh" lang="zh-Hans">
-        <li class="articles-index-item">
-          <a class="articles-index-link" href="zh-hans/lab-results-record-log.html">
-            <span class="articles-index-link-title">怎么把历次化验结果整理成一份长期记录</span>
-            <span class="articles-index-link-date">更新日期：2026 年 12 月 9 日</span>
-          </a>
-        </li>
-        <li class="articles-index-item">
-          <a class="articles-index-link" href="zh-hans/lab-report-abbreviations-glossary.html">
-            <span class="articles-index-link-title">化验单常见缩写速查：ALT、AST、GGT 等名称对照</span>
-            <span class="articles-index-link-date">更新日期：2026 年 12 月 9 日</span>
-          </a>
-        </li>
-      </ul>
+        <ul class="articles-index-list articles-index-list--zh">
+          <li class="articles-index-item">
+            <a class="articles-index-link" href="zh-hans/lab-results-record-log.html">
+              <span class="articles-index-link-body">
+                <span class="articles-index-link-title">怎么把历次化验结果整理成一份长期记录</span>
+                <span class="articles-index-link-date">更新日期：2026 年 12 月 9 日</span>
+              </span>
+              <span class="articles-index-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="articles-index-item">
+            <a class="articles-index-link" href="zh-hans/lab-report-abbreviations-glossary.html">
+              <span class="articles-index-link-body">
+                <span class="articles-index-link-title">化验单常见缩写速查：ALT、AST、GGT 等名称对照</span>
+                <span class="articles-index-link-date">更新日期：2026 年 12 月 9 日</span>
+              </span>
+              <span class="articles-index-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="articles-lang-panel" id="ja" data-lang-panel="ja" lang="ja">
+        <div class="articles-index-header">
+          <span class="articles-index-accent" aria-hidden="true"></span>
+          <h2 class="articles-index-title">記事</h2>
+        </div>
+
+        <ul class="articles-index-list articles-index-list--ja">
+          <li class="articles-index-item">
+            <a class="articles-index-link" href="ja/lab-results-record-log.html">
+              <span class="articles-index-link-body">
+                <span class="articles-index-link-title">検査値の記録を続けるには？健康診断の結果を長く残す方法</span>
+                <span class="articles-index-link-date">更新日：2026 年 12 月 9 日</span>
+              </span>
+              <span class="articles-index-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="articles-index-item">
+            <a class="articles-index-link" href="ja/lab-report-abbreviations-glossary.html">
+              <span class="articles-index-link-body">
+                <span class="articles-index-link-title">検査結果の略語一覧：ALT・AST・γ-GTP（GGT）などの正式名称</span>
+                <span class="articles-index-link-date">更新日：2026 年 12 月 9 日</span>
+              </span>
+              <span class="articles-index-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </section>
     </div>
   </main>
 
@@ -90,16 +160,140 @@
           <span>Oh My Liver (OhMyLiver)</span>
         </div>
         <ul class="footer-links">
-          <li><a href="../privacy.html">Privacy Policy</a></li>
-          <li><a href="../terms.html">Terms of Service</a></li>
+          <li><a href="../privacy.html" data-ui="privacy">Privacy Policy</a></li>
+          <li><a href="../terms.html" data-ui="terms">Terms of Service</a></li>
           <li><a href="https://apps.apple.com/app/id6758372281" target="_blank" rel="noopener noreferrer">App Store</a></li>
         </ul>
       </div>
       <div class="footer-bottom">
         <p>&copy; 2024–2026 Oh My Liver (OhMyLiver). All rights reserved.</p>
-        <p>Support &amp; legal information is available via our Privacy Policy and Terms of Service.</p>
+        <p data-ui="support">Support &amp; legal information is available via our Privacy Policy and Terms of Service.</p>
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var UI = {
+        en: {
+          htmlLang: 'en',
+          bodyClass: 'lang-en',
+          title: 'Articles | Oh My Liver',
+          nav: 'Articles',
+          privacy: 'Privacy Policy',
+          terms: 'Terms of Service',
+          support: 'Support & legal information is available via our Privacy Policy and Terms of Service.'
+        },
+        ja: {
+          htmlLang: 'ja',
+          bodyClass: 'lang-ja',
+          title: '記事 | Oh My Liver',
+          nav: '記事',
+          privacy: 'プライバシーポリシー',
+          terms: '利用規約',
+          support: 'サポートおよび法的情報はプライバシーポリシー・利用規約をご確認ください。'
+        },
+        'zh-Hans': {
+          htmlLang: 'zh-Hans',
+          bodyClass: 'lang-zh-hans',
+          title: '文章 | Oh My Liver',
+          nav: '文章',
+          privacy: '隐私政策',
+          terms: '服务条款',
+          support: '支持与法律条款详情请查看隐私政策与服务条款页面。'
+        }
+      };
+
+      function normalizeLang(raw) {
+        if (!raw) return null;
+        var s = String(raw).trim().toLowerCase();
+        if (s === 'en' || s.indexOf('en-') === 0) return 'en';
+        if (s === 'ja' || s.indexOf('ja-') === 0) return 'ja';
+        if (s === 'zh' || s.indexOf('zh-') === 0) return 'zh-Hans';
+        return null;
+      }
+
+      function langFromReferrer() {
+        try {
+          var ref = document.referrer || '';
+          if (ref.indexOf('/articles/ja/') !== -1) return 'ja';
+          if (ref.indexOf('/articles/zh-hans/') !== -1) return 'zh-Hans';
+          if (ref.indexOf('/articles/en/') !== -1) return 'en';
+        } catch (e) {}
+        return null;
+      }
+
+      function applyLang(lang, persist, updateUrl) {
+        var code = UI[lang] ? lang : 'en';
+        var pack = UI[code];
+
+        document.documentElement.classList.add('js-lang-ready');
+        document.documentElement.lang = pack.htmlLang;
+        document.body.classList.remove('lang-en', 'lang-ja', 'lang-zh-hans');
+        document.body.classList.add(pack.bodyClass);
+        document.title = pack.title;
+
+        var panels = document.querySelectorAll('[data-lang-panel]');
+        for (var i = 0; i < panels.length; i++) {
+          panels[i].hidden = panels[i].getAttribute('data-lang-panel') !== code;
+        }
+
+        var uiNodes = document.querySelectorAll('[data-ui]');
+        for (var j = 0; j < uiNodes.length; j++) {
+          var key = uiNodes[j].getAttribute('data-ui');
+          if (pack[key]) uiNodes[j].textContent = pack[key];
+        }
+
+        var btns = document.querySelectorAll('[data-articles-lang]');
+        for (var k = 0; k < btns.length; k++) {
+          var active = btns[k].getAttribute('data-articles-lang') === code;
+          btns[k].classList.toggle('is-active', active);
+          btns[k].setAttribute('aria-pressed', active ? 'true' : 'false');
+        }
+
+        if (persist) {
+          try {
+            localStorage.setItem('siteLang', code);
+            localStorage.setItem('preferredLang', code.indexOf('zh') === 0 ? 'zh' : code);
+          } catch (e) {}
+        }
+
+        if (updateUrl && window.history && window.history.replaceState) {
+          try {
+            var url = new URL(window.location.href);
+            if (code === 'en') url.searchParams.delete('lang');
+            else url.searchParams.set('lang', code);
+            url.hash = '';
+            window.history.replaceState(null, '', url.pathname + url.search);
+          } catch (e) {}
+        }
+      }
+
+      document.addEventListener('click', function (ev) {
+        var btn = ev.target.closest('[data-articles-lang]');
+        if (!btn) return;
+        applyLang(btn.getAttribute('data-articles-lang'), true, true);
+      });
+
+      var urlLang = null;
+      try {
+        urlLang = normalizeLang(new URLSearchParams(window.location.search).get('lang'));
+      } catch (e) {}
+
+      var hashLang = null;
+      try {
+        hashLang = normalizeLang((window.location.hash || '').replace(/^#/, ''));
+      } catch (e) {}
+
+      var savedLang = null;
+      try {
+        savedLang = normalizeLang(localStorage.getItem('siteLang'));
+      } catch (e) {}
+
+      var refLang = langFromReferrer();
+      var initial = urlLang || hashLang || refLang || savedLang || 'en';
+      applyLang(initial, Boolean(urlLang || hashLang || refLang), false);
+    })();
+  </script>
 </body>
 </html>
