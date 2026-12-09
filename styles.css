@@ -1113,6 +1113,173 @@ a {
 }
 
 /* ==========================================================================
+   FAQ Section — Quiet Editorial Accordion (Native <details>/<summary>)
+   ========================================================================== */
+
+.faq-section {
+  padding: 84px 0;
+  border-bottom: 1px solid var(--hairline);
+}
+
+@media (min-width: 900px) {
+  .faq-section {
+    padding: 108px 0;
+  }
+}
+
+.faq-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+@media (min-width: 900px) {
+  .faq-layout {
+    grid-template-columns: minmax(0, 0.34fr) minmax(0, 0.66fr);
+    gap: 64px;
+  }
+  .faq-header {
+    position: sticky;
+    top: 96px;
+  }
+}
+
+.faq-accent-rule {
+  display: block;
+  width: 34px;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--accent-emerald);
+  margin-bottom: 18px;
+}
+
+.faq-header .section-heading {
+  margin-bottom: 0;
+}
+
+.faq-list {
+  border-top: 1px solid var(--hairline);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--hairline);
+  transition: background-color 0.2s ease;
+}
+
+.faq-summary {
+  list-style: none;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 0;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  color: var(--ink-primary);
+  transition: color 0.18s ease;
+}
+
+.faq-summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-summary::marker {
+  content: "";
+}
+
+.faq-summary:hover .faq-question {
+  color: var(--accent-emerald);
+}
+
+.faq-question {
+  font-size: 1.04rem;
+  font-weight: 600;
+  letter-spacing: -0.014em;
+  line-height: 1.45;
+  padding-top: 2px;
+  transition: color 0.18s ease;
+}
+
+body.lang-ja .faq-question,
+body.lang-zh-hans .faq-question,
+body.lang-zh-hant .faq-question {
+  letter-spacing: -0.005em;
+  line-height: 1.5;
+}
+
+.faq-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: var(--bg-muted);
+  color: var(--ink-muted);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.faq-icon svg {
+  width: 15px;
+  height: 15px;
+}
+
+.faq-icon-v {
+  transform-origin: center;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
+}
+
+.faq-summary:hover .faq-icon {
+  background: var(--accent-emerald-soft);
+  color: var(--accent-emerald);
+}
+
+.faq-item[open] .faq-icon {
+  background: var(--accent-emerald-soft);
+  color: var(--accent-emerald);
+}
+
+.faq-item[open] .faq-icon-v {
+  transform: scaleY(0);
+  opacity: 0;
+}
+
+.faq-answer {
+  padding: 0 40px 24px 0;
+}
+
+.faq-answer p {
+  font-size: 0.96rem;
+  line-height: 1.72;
+  color: var(--ink-secondary);
+}
+
+body.lang-ja .faq-answer p,
+body.lang-zh-hans .faq-answer p,
+body.lang-zh-hant .faq-answer p {
+  line-height: 1.8;
+}
+
+@media (max-width: 639px) {
+  .faq-summary {
+    padding: 19px 0;
+    gap: 14px;
+  }
+  .faq-question {
+    font-size: 0.99rem;
+  }
+  .faq-answer {
+    padding: 0 8px 20px 0;
+  }
+  .faq-answer p {
+    font-size: 0.93rem;
+  }
+}
+
+/* ==========================================================================
    Multilingual Section — Japanese & Chinese (Compact, Native Typography)
    ========================================================================== */
 
