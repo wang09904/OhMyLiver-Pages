@@ -13,6 +13,12 @@
 - [化验单常见缩写速查：ALT、AST、GGT 等名称对照](https://wang09904.github.io/OhMyLiver-Pages/articles/zh-hans/lab-report-abbreviations-glossary.html)
 - [検査値の記録を続けるには？健康診断の結果を長く残す方法](https://wang09904.github.io/OhMyLiver-Pages/articles/ja/lab-results-record-log.html)
 - [検査結果の略語一覧：ALT・AST・γ-GTP（GGT）などの正式名称](https://wang09904.github.io/OhMyLiver-Pages/articles/ja/lab-report-abbreviations-glossary.html)
+- [How to Keep a Daily Log of Meals, Movement, Weight and Waist If You Have Fatty Liver](https://wang09904.github.io/OhMyLiver-Pages/articles/en/fatty-liver-daily-log.html)
+- [有脂肪肝，日常饮食、运动、体重和腰围怎么记](https://wang09904.github.io/OhMyLiver-Pages/articles/zh-hans/fatty-liver-daily-log.html)
+- [脂肪肝と言われた人の生活習慣の記録のつけ方：食事・運動・体重・腹囲を毎日どう残すか](https://wang09904.github.io/OhMyLiver-Pages/articles/ja/fatty-liver-daily-log.html)
+- [Organizing Lab Report Photos in iPhone Photos by Test Date](https://wang09904.github.io/OhMyLiver-Pages/articles/en/lab-report-photos-organize.html)
+- [手机相册里的化验单照片怎么按检查日期整理](https://wang09904.github.io/OhMyLiver-Pages/articles/zh-hans/lab-report-photos-organize.html)
+- [スマホに撮った検査結果の写真を、検査日ごとに整理する方法](https://wang09904.github.io/OhMyLiver-Pages/articles/ja/lab-report-photos-organize.html)
 
 ## Legal
 - [Privacy Policy](https://wang09904.github.io/OhMyLiver-Pages/privacy.html)
