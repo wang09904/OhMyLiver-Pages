@@ -22,6 +22,9 @@
 - [How to Compare Two Lab Results Side by Side](https://wang09904.github.io/OhMyLiver-Pages/articles/en/compare-two-lab-results.html)
 - [两次化验结果怎么并排对照](https://wang09904.github.io/OhMyLiver-Pages/articles/zh-hans/compare-two-lab-results.html)
 - [2回分の検査結果を並べて比べる方法](https://wang09904.github.io/OhMyLiver-Pages/articles/ja/compare-two-lab-results.html)
+- [How to Organize Your Records Before a Doctor Visit](https://wang09904.github.io/OhMyLiver-Pages/articles/en/organize-records-before-doctor-visit.html)
+- [就诊前，怎么把记录整理好带去给医生看](https://wang09904.github.io/OhMyLiver-Pages/articles/zh-hans/organize-records-before-doctor-visit.html)
+- [受診の前に、手元の記録を整理して持っていく方法](https://wang09904.github.io/OhMyLiver-Pages/articles/ja/organize-records-before-doctor-visit.html)
 
 ## Legal
 - [Privacy Policy](https://wang09904.github.io/OhMyLiver-Pages/privacy.html)
