@@ -25,6 +25,9 @@
 - [How to Organize Your Records Before a Doctor Visit](https://wang09904.github.io/OhMyLiver-Pages/articles/en/organize-records-before-doctor-visit.html)
 - [就诊前，怎么把记录整理好带去给医生看](https://wang09904.github.io/OhMyLiver-Pages/articles/zh-hans/organize-records-before-doctor-visit.html)
 - [受診の前に、手元の記録を整理して持っていく方法](https://wang09904.github.io/OhMyLiver-Pages/articles/ja/organize-records-before-doctor-visit.html)
+- [Your Record Checklist Before and After a Health Checkup](https://wang09904.github.io/OhMyLiver-Pages/articles/en/checkup-record-checklist.html)
+- [体检或复查前后，自己的记录清单](https://wang09904.github.io/OhMyLiver-Pages/articles/zh-hans/checkup-record-checklist.html)
+- [健康診断や再検査の前後に使う、自分の記録チェックリスト](https://wang09904.github.io/OhMyLiver-Pages/articles/ja/checkup-record-checklist.html)
 
 ## Legal
 - [Privacy Policy](https://wang09904.github.io/OhMyLiver-Pages/privacy.html)
