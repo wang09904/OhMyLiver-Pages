@@ -28,6 +28,9 @@
 - [Your Record Checklist Before and After a Health Checkup](https://wang09904.github.io/OhMyLiver-Pages/articles/en/checkup-record-checklist.html)
 - [体检或复查前后，自己的记录清单](https://wang09904.github.io/OhMyLiver-Pages/articles/zh-hans/checkup-record-checklist.html)
 - [健康診断や再検査の前後に使う、自分の記録チェックリスト](https://wang09904.github.io/OhMyLiver-Pages/articles/ja/checkup-record-checklist.html)
+- [Dining Out, Business Trips and Holidays: How to Keep Your Habit Log Going](https://wang09904.github.io/OhMyLiver-Pages/articles/en/keep-habit-log-irregular-days.html)
+- [聚餐、出差、过节：不规律的日子怎么继续记习惯](https://wang09904.github.io/OhMyLiver-Pages/articles/zh-hans/keep-habit-log-irregular-days.html)
+- [忘年会・出張・年末年始：不規則な日に習慣記録を続ける方法](https://wang09904.github.io/OhMyLiver-Pages/articles/ja/keep-habit-log-irregular-days.html)
 
 ## Legal
 - [Privacy Policy](https://wang09904.github.io/OhMyLiver-Pages/privacy.html)
